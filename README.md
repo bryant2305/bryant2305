@@ -8,18 +8,40 @@
 
 ## 👨‍💻 About Me
 
-I'm an **AWS Certified Solutions Architect** and **HashiCorp Certified Terraform Associate**, Cloud/DevOps Engineer, and Backend Engineer with 4 years building scalable, high-availability systems. I specialize in serverless architectures, microservices, RESTful APIs, Infrastructure as Code, and AI-powered automation.
+I'm an **AWS Certified Solutions Architect** and **HashiCorp Certified Terraform Associate**, Cloud/DevOps Engineer, and Backend Engineer with 4 years building scalable, high-availability systems. I specialize in serverless architectures, microservices, RESTful APIs, Infrastructure as Code, and **AI-powered automation**: from LLM chatbots to MCP servers that connect models to real production tools.
 
-Currently working on designing cloud-native solutions and internal automation pipelines. Previously built backend and cloud services for a Dominican Government platform with **500K+ downloads**.
+Currently working on designing cloud-native solutions, internal automation pipelines, and AI integrations that replace manual processes. Previously built backend and cloud services for a Dominican Government platform with **500K+ downloads**.
 
 Things I care about most:
 
 - ☁️ **Cloud Architecture** — Designing serverless, event-driven, and distributed systems on AWS aligned with the Well-Architected Framework
+- 🤖 **AI Engineering** — Building production chatbots, LLM-powered workflows, and **MCP (Model Context Protocol)** integrations with OpenAI and Gemini that automate real work and replace manual tools
 - 🔧 **Infrastructure as Code** — Provisioning reproducible, version-controlled environments with Terraform, CloudFormation & AWS CDK
 - 📦 **Container Orchestration** — Kubernetes and Docker for scalable, self-healing deployments
 - 🔍 **Observability & Reliability** — CloudWatch, SLOs, automated alerting, and incident response
-- 🤖 **AI Automation** — Integrating LLMs and AWS ML services (Rekognition) into production workflows
 - 🔐 **Cloud Security** — IAM least-privilege, VPC isolation, and security-first architecture
+
+---
+
+## 🧠 AI & Automation
+
+I build AI where it removes real manual work, with people in the loop for the decisions that matter.
+
+- 💬 **Chatbots & LLM apps** — Conversational assistants and AI-powered workflows built on **OpenAI** and **Google Gemini**
+- 🔌 **MCP servers & tool integrations** — Connecting LLMs to internal systems and APIs through the Model Context Protocol, so models can act on real data
+- ⚙️ **Process automation** — Replacing manual operations and legacy tools with AI-driven pipelines
+- 👁️ **Computer vision pipelines** — Event-driven image processing on AWS with **Amazon Rekognition**
+- ✅ **Human-in-the-loop design** — AI does the first pass, work is queued for human review, and people keep the final call
+- 🛠️ **AI-assisted development** — Using AI coding tools daily to ship and review code and infrastructure faster
+
+<p align="left">
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Amazon-Rekognition-%23FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>
 
 ---
 
