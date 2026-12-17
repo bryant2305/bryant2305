@@ -8,7 +8,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an **AWS Certified Solutions Architect**, Cloud/DevOps Engineer, and Backend Engineer with 4 years building scalable, high-availability systems. I specialize in serverless architectures, microservices, RESTful APIs, Infrastructure as Code, and AI-powered automation.
+I'm an **AWS Certified Solutions Architect** and **HashiCorp Certified Terraform Associate**, Cloud/DevOps Engineer, and Backend Engineer with 4 years building scalable, high-availability systems. I specialize in serverless architectures, microservices, RESTful APIs, Infrastructure as Code, and AI-powered automation.
 
 Currently working on designing cloud-native solutions and internal automation pipelines. Previously built backend and cloud services for a Dominican Government platform with **500K+ downloads**.
 
@@ -28,8 +28,11 @@ Things I care about most:
 ## 🏅 Certifications
 
 <p align="left">
-  <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/">
+  <a href="https://www.credly.com/badges/7fd7bbcc-653e-4f16-8821-6a21ae7aacee/public_url">
     <img src="https://img.shields.io/badge/AWS%20Certified-Solutions%20Architect%20Associate-%23FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  </a>
+  <a href="https://www.credly.com/badges/39674408-9956-4645-b1e5-90fe5e2b5720/public_url">
+    <img src="https://img.shields.io/badge/HashiCorp%20Certified-Terraform%20Associate%20(004)-%23844FBA?style=for-the-badge&logo=terraform&logoColor=white" />
   </a>
   <a href="https://aws.amazon.com/training/learn-about/cloud-essentials/">
     <img src="https://img.shields.io/badge/AWS%20Knowledge-Cloud%20Essentials-%23FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
